@@ -1,0 +1,30 @@
+# Vivado
+*.jou
+*.log
+*.str
+*.cache
+*.runs
+*.sim
+*.xpr
+.vivado/
+
+# ModelSim
+work/
+transcript
+*.wlf
+modelsim.ini
+vsim.wlf
+wlft*
+
+# Xilinx
+.Xil/
+constraints/
+
+# Backup
+*.bak
+*.backup.jou
+*.backup.log
+
+# IDE
+*.cr.mti
+*.mpf
